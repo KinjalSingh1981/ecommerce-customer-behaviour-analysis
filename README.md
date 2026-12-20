@@ -98,3 +98,30 @@ ecommerce-customer-revenue-analysis/
 ## Conclusion
 
 This project demonstrates how exploratory data analysis can transform raw e-commerce transactions into actionable insights about customer retention, revenue generation, brand performance, and product strategy.
+
+
+
+## Project Structure
+
+- `ecommerce-funnel-ab-testing.ipynb` — Complete exploratory data analysis and customer behaviour analysis.
+
+## Tools & Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## Dataset
+
+E-commerce purchase-event data covering January 2020.
+
+## Limitations
+
+- The analysis covers one month of purchase events.
+- Purchase events should not be interpreted as distinct orders.
+- Customer first-time status refers to the first purchase observed in this dataset.
+- Category analysis covers only records with available category information.
+- Revenue analysis does not account for costs or profit margins.
